@@ -1,19 +1,19 @@
 [
   {
     "full_name": "pbakaus/impeccable",
-    "stargazers_count": 117753,
-    "open_issues_count": 78,
-    "forks_count": 7058
+    "stargazers_count": 120170,
+    "open_issues_count": 89,
+    "forks_count": 7226
   },
   {
     "full_name": "rmyndharis/OpenWA",
-    "stargazers_count": 17441,
-    "open_issues_count": 7,
-    "forks_count": 4074
+    "stargazers_count": 17585,
+    "open_issues_count": 3,
+    "forks_count": 4095
   },
   {
     "full_name": "outray-platform/outray",
-    "stargazers_count": 1294,
+    "stargazers_count": 1295,
     "open_issues_count": 19,
     "forks_count": 132
   },
@@ -25,15 +25,15 @@
   },
   {
     "full_name": "farzaa/clicky",
-    "stargazers_count": 8079,
+    "stargazers_count": 8091,
     "open_issues_count": 95,
-    "forks_count": 1612
+    "forks_count": 1617
   },
   {
     "full_name": "shadcn-ui/ui",
-    "stargazers_count": 129221,
-    "open_issues_count": 1747,
-    "forks_count": 11451
+    "stargazers_count": 129657,
+    "open_issues_count": 1748,
+    "forks_count": 11447
   },
   {
     "full_name": "saulsharma/apple-news-ui",
@@ -50,14 +50,14 @@
   {
     "full_name": "quran/quran.com-frontend-next",
     "stargazers_count": 1937,
-    "open_issues_count": 340,
-    "forks_count": 638
+    "open_issues_count": 341,
+    "forks_count": 640
   },
   {
     "full_name": "shadcn-ui/taxonomy",
-    "stargazers_count": 19291,
+    "stargazers_count": 19284,
     "open_issues_count": 215,
-    "forks_count": 2748
+    "forks_count": 2747
   },
   {
     "full_name": "themesberg/flowbite-astro-admin-dashboard",
@@ -67,7 +67,7 @@
   },
   {
     "full_name": "themesberg/flowbite-react",
-    "stargazers_count": 2149,
+    "stargazers_count": 2150,
     "open_issues_count": 198,
     "forks_count": 505
   },
@@ -103,9 +103,9 @@
   },
   {
     "full_name": "microsoft/Web-Dev-For-Beginners",
-    "stargazers_count": 97181,
-    "open_issues_count": 159,
-    "forks_count": 16168
+    "stargazers_count": 97213,
+    "open_issues_count": 161,
+    "forks_count": 16199
   },
   {
     "full_name": "mwangiKibui/node.js-rest-api-documentation",
@@ -127,7 +127,7 @@
   },
   {
     "full_name": "dabit3/polygon-ethereum-nextjs-marketplace",
-    "stargazers_count": 1321,
+    "stargazers_count": 1320,
     "open_issues_count": 41,
     "forks_count": 850
   },
@@ -135,6 +135,6 @@
     "full_name": "cyberboysumanjay/JioSaavnAPI",
     "stargazers_count": 473,
     "open_issues_count": 11,
-    "forks_count": 262
+    "forks_count": 263
   }
 ]
