@@ -1,19 +1,19 @@
 [
   {
     "full_name": "pbakaus/impeccable",
-    "stargazers_count": 125347,
-    "open_issues_count": 111,
-    "forks_count": 7641
+    "stargazers_count": 126904,
+    "open_issues_count": 78,
+    "forks_count": 7745
   },
   {
     "full_name": "rmyndharis/OpenWA",
-    "stargazers_count": 17805,
-    "open_issues_count": 1,
-    "forks_count": 4168
+    "stargazers_count": 17865,
+    "open_issues_count": 3,
+    "forks_count": 4179
   },
   {
     "full_name": "outray-platform/outray",
-    "stargazers_count": 1297,
+    "stargazers_count": 1296,
     "open_issues_count": 19,
     "forks_count": 132
   },
@@ -25,15 +25,15 @@
   },
   {
     "full_name": "farzaa/clicky",
-    "stargazers_count": 8115,
+    "stargazers_count": 8142,
     "open_issues_count": 98,
-    "forks_count": 1628
+    "forks_count": 1631
   },
   {
     "full_name": "shadcn-ui/ui",
-    "stargazers_count": 130499,
-    "open_issues_count": 1793,
-    "forks_count": 11576
+    "stargazers_count": 130692,
+    "open_issues_count": 1801,
+    "forks_count": 11425
   },
   {
     "full_name": "saulsharma/apple-news-ui",
@@ -55,21 +55,21 @@
   },
   {
     "full_name": "shadcn-ui/taxonomy",
-    "stargazers_count": 19282,
+    "stargazers_count": 19285,
     "open_issues_count": 215,
-    "forks_count": 2742
+    "forks_count": 2741
   },
   {
     "full_name": "themesberg/flowbite-astro-admin-dashboard",
     "stargazers_count": 789,
     "open_issues_count": 4,
-    "forks_count": 189
+    "forks_count": 188
   },
   {
     "full_name": "themesberg/flowbite-react",
-    "stargazers_count": 2149,
+    "stargazers_count": 2150,
     "open_issues_count": 198,
-    "forks_count": 504
+    "forks_count": 503
   },
   {
     "full_name": "dopebase/react-native-walkthrough",
@@ -103,9 +103,9 @@
   },
   {
     "full_name": "microsoft/Web-Dev-For-Beginners",
-    "stargazers_count": 97308,
-    "open_issues_count": 31,
-    "forks_count": 16241
+    "stargazers_count": 97336,
+    "open_issues_count": 36,
+    "forks_count": 16254
   },
   {
     "full_name": "mwangiKibui/node.js-rest-api-documentation",
@@ -135,6 +135,6 @@
     "full_name": "cyberboysumanjay/JioSaavnAPI",
     "stargazers_count": 473,
     "open_issues_count": 12,
-    "forks_count": 265
+    "forks_count": 266
   }
 ]
